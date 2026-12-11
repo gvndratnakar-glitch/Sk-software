@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SK Software Developer | Shiv Kumar Ratnakar</title>
+    <style>
+        :root {
+            --bg-dark: #090d16;
+            --card-bg: #111827;
+            --primary: #38bdf8;
+            --secondary: #10b981;
+            --gold: #fbbf24;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        .container { max-width: 900px; margin: auto; padding: 20px; }
+        
+        /* Header & Logo */
+        header {
+            text-align: center;
+            padding: 45px 20px 40px;
+            background: radial-gradient(circle at top, #1e293b 0%, var(--bg-dark) 75%);
+            border-bottom: 1px solid #1f2937;
+        }
+        .shop-logo {
+            width: 140px;
+            height: 140px;
+            object-fit: contain;
+            margin: 0 auto 15px;
+            display: block;
+            filter: drop-shadow(0 8px 20px rgba(56, 189, 248, 0.35));
+        }
+        .udyam-tag {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            color: #34d399;
+            border: 1px solid #059669;
+            padding: 5px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        h1 { font-size: 2.2rem; letter-spacing: 0.5px; color: #ffffff; margin-bottom: 5px; }
+        .founder { font-size: 1.15rem; color: var(--gold); font-weight: 600; margin-bottom: 10px; }
+        .tagline { color: var(--text-muted); max-width: 600px; margin: 0 auto 25px; }
+        
+        .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-whatsapp { background: #25D366; color: #052e16; }
+        .btn-email { background: var(--primary); color: #082f49; }
+
+        /* Sections */
+        .section { margin-top: 45px; }
+        .section-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            border-left: 4px solid var(--secondary);
+            padding-left: 12px;
+        }
+
+        /* Services Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #1f2937;
+            transition: border-color 0.3s;
+        }
+        .card:hover { border-color: var(--primary); }
+        .card h3 { color: #f1f5f9; margin-bottom: 8px; font-size: 1.15rem; }
+        .card p { color: var(--text-muted); font-size: 0.92rem; }
+
+        /* Udyam Verification Box */
+        .verify-box {
+            background: linear-gradient(145deg, #111827, #0f172a);
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .verify-info { flex: 1; min-width: 240px; }
+        .verify-info h3 { color: #34d399; margin-bottom: 8px; }
+        .qr-container { text-align: center; }
+        .qr-img {
+            width: 120px;
+            height: 120px;
+            background: #ffffff;
+            padding: 6px;
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto 8px;
+        }
+        .verify-btn {
+            display: inline-block;
+            background: #10b981;
+            color: #022c22;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 12px;
+            font-size: 0.9rem;
+        }
+
+        /* Contact & Address */
+        .contact-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #1f2937;
+        }
+        .contact-item { margin-bottom: 14px; font-size: 1rem; }
+        .contact-item strong { color: var(--primary); display: inline-block; min-width: 110px; }
+        .contact-item a { color: #e2e8f0; text-decoration: none; }
+        .contact-item a:hover { text-decoration: underline; color: var(--primary); }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 25px 10px;
+            border-top: 1px solid #1f2937;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Aapka Transparent Logo -->
+        <img src="logo.png" alt="SK Software Developer Logo" class="shop-logo">
+        
+        <div class="udyam-tag">✓ Govt. Udyam Registered Enterprise</div>
+        <h1>SK SOFTWARE DEVELOPER</h1>
+        <div class="founder">Shiv Kumar Ratnakar — Founder & Lead Developer</div>
+        <p class="tagline">Custom Software, Modern Websites, Mobile Applications aur Interactive Games ke liye aapka bharosemand technical partner.</p>
+        
+        <div class="cta-group">
+            <a href="https://wa.me." target="_blank" class="btn btn-whatsapp">
+                💬 WhatsApp Chat
+            </a>
+            <a href="mailto:LIFELINE10037@GMAIL.COM" class="btn btn-email">
+                ✉️ Send Email
+            </a>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- Services Section -->
+        <div class="section">
+            <h2 class="section-title">Our Development Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>💻 Custom Software</h3>
+                    <p>Business management, billing, inventory aur office automation ke liye fast aur secure desktop/web software.</p>
+                </div>
+                <div class="card">
+                    <h3>🌐 Website Development</h3>
+                    <p>Responsive business websites, e-commerce stores, portfolio aur dynamic web portals.</p>
+                </div>
+                <div class="card">
+                    <h3>📱 Mobile Apps</h3>
+                    <p>Android aur cross-platform mobile applications jo smooth UI aur high performance ke sath kaam karte hain.</p>
+                </div>
+                <div class="card">
+                    <h3>🎮 Game Development</h3>
+                    <p>2D/3D casual aur interactive mobile/web games आकर्षक graphics aur engaging gameplay ke sath.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Udyam Verification Section -->
+        <div class="section">
+            <h2 class="section-title">Business Registration & Trust</h2>
+            <div class="verify-box">
+                <div class="verify-info">
+                    <h3>MSME / Udyam Verified Business</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem;">SK Software Developer ek registered enterprise hai. Aap QR code scan karke ya niche diye gaye official link par click karke hamara Udyam certificate verify kar sakte hain.</p>
+                    <a href="https://udyamregistration.gov.in" target="_blank" class="verify-btn">
+                        Verify Udyam Certificate ↗
+                    </a>
+                </div>
+                <div class="qr-container">
+                    <img src="qr.png" alt="Udyam Verification QR" class="qr-img">
+                    <span style="font-size: 0.8rem; color: #94a3b8;">Scan to Verify</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact & Location Section -->
+        <div class="section">
+            <h2 class="section-title">Contact & Office Address</h2>
+            <div class="contact-card">
+                <div class="contact-item">
+                    <strong>Developer:</strong> Shiv Kumar Ratnakar
+                </div>
+                <div class="contact-item">
+                    <strong>WhatsApp 1:</strong> <a href="https://wa.me" target="_blank">+91 9109893285</a>
+                </div>
+                <div class="contact-item">
+                    <strong>WhatsApp 2:</strong> <a href="https://wa.me" target="_blank">+91 9039210037</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Email:</strong> <a href="mailto:LIFELINE10037@GMAIL.COM">LIFELINE10037@GMAIL.COM</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Address:</strong> Balaudi, Sarsiwa, Dist. Sarangarh-Bilaigarh, Chhattisgarh - 493559
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 SK Software Developer (Shiv Kumar Ratnakar). All Rights Reserved.
+    </footer>
+
+</body>
+</html>
+
