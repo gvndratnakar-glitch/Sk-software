@@ -1,370 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shiv Kumar Ratnakar - SK Software Developer | Custom Software & Web Development</title>
-    <meta name="description" content="Official portfolio of Shiv Kumar Ratnakar (Mr-SK), founder of SK Software Developer in Sarangarh-Bilaigarh, Chhattisgarh. Expert in Custom Software, Websites, Mobile Apps, and Game Development.">
-    <meta name="keywords" content="Shiv Kumar Ratnakar, SK Software Developer, Mr-SK, Software Developer Chhattisgarh, Web Developer Sarangarh, Sarsiwa">
-    <meta name="author" content="Shiv Kumar Ratnakar">
-
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "SK SOFTWARE DEVELOPER",
-      "founder": {
-        "@type": "Person",
-        "name": "Shiv Kumar Ratnakar"
-      },
-     "url": "https://sksoftwaredeveloper.vercel.app",
-     "logo": "https://sksoftwaredeveloper.vercel.app/logo.png",
-        
-      "telephone": "+91-9109893285",
-      "email": "LIFELINE10037@GMAIL.COM",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Balaudi, Sarsiwa",
-        "addressLocality": "Sarangarh-Bilaigarh",
-        "addressRegion": "Chhattisgarh",
-        "postalCode": "493559",
-        "addressCountry": "IN"
-      }
-    }
-    </script>
-
-    <style>
-        :root {
-            --bg-dark: #070b14;
-            --surface: #111827;
-            --surface-hover: #1a2438;
-            --primary: #38bdf8;
-            --primary-glow: rgba(56, 189, 248, 0.25);
-            --secondary: #10b981;
-            --gold: #fbbf24;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border-color: rgba(255, 255, 255, 0.08);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-            background-color: var(--bg-dark);
-            color: var(--text-main);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(7, 11, 20, 0.9);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border-color);
-            padding: 14px 20px;
-        }
-
-        .nav-container {
-            max-width: 1000px;
-            margin: auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-weight: 800;
-            font-size: 1.1rem;
-            color: var(--text-main);
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .nav-brand img {
-            width: 34px;
-            height: 34px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 1px solid rgba(251, 191, 36, 0.5);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 20px;
-        }
-
-        .nav-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-
-        header {
-            text-align: center;
-            padding: 60px 20px 55px;
-            background: radial-gradient(circle at 50% 0%, #172554 0%, var(--bg-dark) 70%);
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .shop-logo {
-            width: 135px;
-            height: 135px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 3px solid rgba(251, 191, 36, 0.55);
-            margin: 0 auto 20px;
-            display: block;
-            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
-        }
-
-        .udyam-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(16, 185, 129, 0.12);
-            color: #34d399;
-            border: 1px solid rgba(16, 185, 129, 0.4);
-            padding: 6px 16px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-bottom: 16px;
-        }
-
-        h1 {
-            font-size: clamp(1.8rem, 4vw, 2.6rem);
-            color: #ffffff;
-            margin-bottom: 8px;
-        }
-
-        .founder {
-            font-size: 1.15rem;
-            color: var(--gold);
-            font-weight: 600;
-            margin-bottom: 14px;
-        }
-
-        .tagline {
-            color: var(--text-muted);
-            max-width: 620px;
-            margin: 0 auto 30px;
-            font-size: 1.02rem;
-        }
-
-        .cta-group {
-            display: flex;
-            gap: 14px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 13px 26px;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-whatsapp {
-            background: #25D366;
-            color: #032210;
-        }
-
-        .btn-email {
-            background: var(--primary);
-            color: #041d2e;
-        }
-
-        .container {
-            max-width: 1000px;
-            margin: auto;
-            padding: 20px;
-        }
-
-        .section {
-            margin-top: 60px;
-        }
-
-        .section-header {
-            margin-bottom: 26px;
-        }
-
-        .section-title {
-            font-size: 1.6rem;
-            color: #ffffff;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .section-title::before {
-            content: '';
-            display: inline-block;
-            width: 5px;
-            height: 24px;
-            background: linear-gradient(to bottom, var(--primary), var(--secondary));
-            border-radius: 4px;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: var(--surface);
-            padding: 26px;
-            border-radius: 16px;
-            border: 1px solid var(--border-color);
-        }
-
-        .card-icon {
-            width: 46px;
-            height: 46px;
-            background: rgba(56, 189, 248, 0.1);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.4rem;
-            margin-bottom: 16px;
-        }
-
-        .card h3 {
-            color: #f8fafc;
-            margin-bottom: 10px;
-            font-size: 1.15rem;
-        }
-
-        .card p {
-            color: var(--text-muted);
-            font-size: 0.92rem;
-        }
-
-        .verify-box {
-            background: linear-gradient(135deg, #111827 0%, #0d1b2a 100%);
-            border: 1px solid rgba(16, 185, 129, 0.3);
-            border-radius: 16px;
-            padding: 30px;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 24px;
-        }
-
-        .verify-info {
-            flex: 1;
-            min-width: 260px;
-        }
-
-        .verify-info h3 {
-            color: #34d399;
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-        }
-
-        .verify-info p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        .qr-container {
-            text-align: center;
-            background: rgba(255, 255, 255, 0.03);
-            padding: 14px;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-        }
-
-        .qr-img {
-            width: 125px;
-            height: 125px;
-            background: #ffffff;
-            padding: 8px;
-            border-radius: 8px;
-            display: block;
-            margin: 0 auto 8px;
-        }
-
-        .verify-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: var(--secondary);
-            color: #022c22;
-            padding: 11px 20px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 700;
-            margin-top: 16px;
-            font-size: 0.9rem;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 16px;
-            background: var(--surface);
-            padding: 28px;
-            border-radius: 16px;
-            border: 1px solid var(--border-color);
-        }
-
-        .contact-item {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            padding: 12px;
-            background: rgba(255, 255, 255, 0.02);
-            border-radius: 10px;
-        }
-
-        .contact-item span {
-            color: var(--primary);
-            font-size: 0.82rem;
-            font-weight: 600;
-            text-transform: uppercase;
-        }
-
-        .contact-item a, .contact-item p {
-            color: #f1f5f9;
-            text-decoration: none;
-            font-size: 0.98rem;
-            font-weight: 500;
-        }
-
-        footer {
-            text-align: center;
-            margin-top: 70px;
-            padding: 30px 20px;
-            border-top: 1px solid var(--border-color);
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            background: #05080f;
-        }
-
-        @media (max-width: 600px) {
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiv Kumar Ratnakar - SK Software Developer</title>
+<meta name="description" content="Official portfolio of Shiv Kumar Ratnakar (Mr-SK), founder of SK Software Developer in Sarangarh-Bilaigarh, Chhattisgarh.">
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,sans-serif;background:#070b14;color:#f8fafc;line-height:1.6}
+nav{position:sticky;top:0;z-index:100;background:rgba(7,11,20,.92);border-bottom:1px solid rgba(255,255,255,.08);padding:14px 20px}
+.nav-box{max-width:960px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:1.1rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid #fbbf24}
+.links{display:flex;gap:18px}
+.links a{color:#94a3b8;text-decoration:none;font-size:.9rem}
+.links a:hover{color:#38bdf8}
+header{text-align:center;padding:55px 20px;background:radial-gradient(circle at top,#172554 0%,#070b14 70%);border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{width:135px;height:135px;border-radius:50%;object-fit:cover;border:3px solid rgba(251,191,36,.6);margin:0 auto 18px;display:block;box-shadow:0 10px 30px rgba(56,189,248,.3)}
+.tag{display:inline-block;background:rgba(16,185,129,.15);color:#34d399;border:1px solid rgba(16,185,129,.4);padding:5px 15px;border-radius:50px;font-size:.85rem;font-weight:600;margin-bottom:14px}
+h1{font-size:clamp(1.8rem,4vw,2.5rem);color:#fff;margin-bottom:6px}
+.founder{font-size:1.15rem;color:#fbbf24;font-weight:600;margin-bottom:12px}
+.sub{color:#94a3b8;max-width:600px;margin:0 auto 28px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.95rem}
+.wa{background:#25D366;color:#032210}
+.em{background:#38bdf8;color:#041d2e}
+.wrap{max-width:960px;margin:auto;padding:20px}
+.sec{margin-top:50px}
+h2{font-size:1.5rem;color:#fff;margin-bottom:22px;border-left:4px solid #38bdf8;padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#111827;padding:24px;border-radius:14px;border:1px solid rgba(255,255,255,.08)}
+.card h3{color:#f8fafc;margin-bottom:8px;font-size:1.12rem}
+.card p{color:#94a3b8;font-size:.92rem}
+.verify{background:#111827;border:1px solid rgba(16,185,129,.35);border-radius:14px;padding:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.v-info{flex:1;min-width:250px}
+.v-info h3{color:#34d399;margin-bottom:8px;font-size:1.25rem}
+.v-info p{color:#94a3b8;font-size:.94rem}
+.v-btn{display:inline-block;background:#10b981;color:#022c22;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:14px;font-size:.9rem}
+.qr{text-align:center;background:rgba(255,255,255,.03);padding:12px;border-radius:10px}
+.qr img{width:120px;height:120px;background:#fff;padding:6px;border-radius:8px;display:block;margin:0 auto 6px}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;background:#111827;padding:24px;border-radius:14px;border:1px solid rgba(255,255,255,.08)}
+.c-item{padding:10px;background:rgba(255,255,255,.02);border-radius:8px}
+.c-item span{display:block;color:#38bdf8;font-size:.8rem;font-weight:600;text-transform:uppercase}
+.c-item a,.c-item p{color:#f1f5f9;text-decoration:none;font-size:.96rem;font-weight:500}
+footer{text-align:center;margin-top:60px;padding:25px 15px;border-top:1px solid rgba(255,255,255,.08);color:#94a3b8;font-size:.88rem}
+@media(max-width:600px){.links{display:none}.verify{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-box">
+<a href="#" class="brand"><img src="logo.png" alt="SK Logo"><span>SK SOFTWARE</span></a>
+<div class="links"><a href="#services">Services</a><a href="#verify">Verification</a><a href="#contact">Contact</a></div>
+</div>
+</nav>
+<header>
+<img src="logo.png" alt="SK Software Developer" class="logo">
+<div class="tag">✓ Govt. Udyam Registered Enterprise</div>
+<h1>SK SOFTWARE DEVELOPER</h1>
+<div class="founder">Shiv Kumar Ratnakar (Mr-SK)</div>
+<p class="sub">Your trusted technical partner for Custom Software, Modern Websites, Mobile Applications, and Interactive Games.</p>
+<div class="btns">
+<a href="https://wa.me" target="_blank" class="btn wa">💬 Chat on WhatsApp</a>
+<a href="mailto:LIFELINE10037@GMAIL.COM" class="btn em">✉️ Send an Email</a>
+</div>
+</header>
+<div class="wrap">
+<section id="services" class="sec">
+<h2>Our Development Services</h2>
+<div class="grid">
+<div class="card"><h3>💻 Custom Software</h3><p>Fast and secure desktop & web software for business management, billing, inventory, and automation.</p></div>
+<div class="card"><h3>🌐 Website Development</h3><p>Responsive business websites, e-commerce stores, personal portfolios, and dynamic web portals.</p></div>
+<div class="card"><h3>📱 Mobile Apps</h3><p>Android and cross-platform mobile applications designed with smooth UI and high performance.</p></div>
+<div class="card"><h3>🎮 Game Development</h3><p>2D & 3D casual and interactive mobile/web games built with attractive graphics and gameplay.</p></div>
+</div>
+</section>
+<section id="verify" class="sec">
+<h2>Business Registration & Trust</h2>
+<div class="verify">
+<div class="v-info">
+<h3>MSME / Udyam Verified Business</h3>
+<p>SK Software Developer is a government-registered enterprise. Scan the QR code or click below to verify our Udyam registration.</p>
+<a href="https://udyamregistration.gov.in" target="_blank" class="v-btn">Verify Udyam Certificate ↗</a>
+</div>
+<div class="qr"><img src="qr.png" alt="Udyam QR"><span style="font-size:.8rem;color:#94a3b8">Scan to Verify</span></div>
+</div>
+</section>
+<section id="contact" class="sec">
+<h2>Contact & Office Location</h2>
+<div class="c-grid">
+<div class="c-item"><span>Founder</span><p>Shiv Kumar Ratnakar (Mr-SK)</p></div>
+<div class="c-item"><span>Phone & WhatsApp</span><a href="tel:+919109893285">+91 91098 93285</a></div>
+<div class="c-item"><span>Email Address</span><a href="mailto:LIFELINE10037@GMAIL.COM">LIFELINE10037@GMAIL.COM</a></div>
+<div class="c-item"><span>Office Address</span><p>Balaudi, Sarsiwa, Dist. Sarangarh-Bilaigarh, Chhattisgarh - 493559</p></div>
+</div>
+</section>
+</div>
+<footer>
+<p>&copy; 2026 SK SOFTWARE DEVELOPER. All Rights Reserved.</p>
+<p style="margin-top:5px;font-size:.8rem">Designed & Developed by Shiv Kumar Ratnakar</p>
+</footer>
+</body>
+</html>
