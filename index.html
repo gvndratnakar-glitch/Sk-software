@@ -14,7 +14,7 @@
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="apple-touch-icon" href="logo.png">
 
-    <!-- Google Fonts (Inter & Plus Jakarta Sans for Modern Look) -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
@@ -107,9 +107,11 @@
         }
 
         .nav-brand img {
-            width: 32px;
-            height: 32px;
-            object-fit: contain;
+            width: 34px;
+            height: 34px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 1px solid rgba(251, 191, 36, 0.5);
         }
 
         .nav-links {
@@ -132,18 +134,20 @@
         /* Hero / Header Section */
         header {
             text-align: center;
-            padding: 65px 20px 55px;
+            padding: 60px 20px 55px;
             background: radial-gradient(circle at 50% 0%, #172554 0%, var(--bg-dark) 70%);
             border-bottom: 1px solid var(--border-color);
         }
 
         .shop-logo {
-            width: 130px;
-            height: 130px;
-            object-fit: contain;
-            margin: 0 auto 18px;
+            width: 135px;
+            height: 135px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid rgba(251, 191, 36, 0.55);
+            margin: 0 auto 20px;
             display: block;
-            filter: drop-shadow(0 10px 25px var(--primary-glow));
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
             transition: transform 0.3s ease;
         }
 
@@ -353,7 +357,3 @@
             gap: 6px;
             background: var(--secondary);
             color: #022c22;
-            padding: 11px 20px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 700;
